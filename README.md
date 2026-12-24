@@ -108,6 +108,10 @@ Run them on the oldest supported Python version:
 uv run --isolated --python 3.11 pytest
 ```
 
+# AI Use
+
+AI was used as a reviewer and wrote the tests / readme
+
 ## License
 
 [GNU General Public License v3.0](LICENSE)
