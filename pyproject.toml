@@ -1,0 +1,26 @@
+[project]
+    name = "tflocker"
+    version = "1.0.0"
+    description = "Manage Tofu/Terraform lock for the current folder"
+    readme = "README.md"
+    requires-python = ">=3.11"
+    dependencies = [
+        "boto3",
+        "python-hcl2"
+    ]
+
+[project.scripts]
+    tflocker = "tflocker.main:main"
+
+[build-system]
+    requires = ["setuptools>=61"]
+    build-backend = "setuptools.build_meta"
+
+[dependency-groups]
+    dev = [
+        "moto[dynamodb,s3]",
+        "pytest"
+    ]
+
+[tool.pytest.ini_options]
+    testpaths = ["tests"]
